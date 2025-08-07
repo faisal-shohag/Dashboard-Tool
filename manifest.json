@@ -1,0 +1,43 @@
+{
+	"name": "Dashboard Tool",
+	"description": "This extension is made with love and used to help a bit to all of our instructors when they are on the playground - SHAKIL & FARHAN ❤️‍🔥| Polished and Modified - Abu Nayim Faisal",
+	"version": "1.1.1",
+	"permissions": ["activeTab", "cookies", "tabs", "storage"],
+	"action": {
+		"default_icon": {
+			"16": "./assets/logo.png",
+			"48": "./assets/logo.png",
+			"128": "./assets/logo.png"
+		},
+		"default_popup": "index.html"
+	},
+	"icons": {
+		"16": "./assets/logo.png",
+		"48": "./assets/logo.png",
+		"128": "./assets/logo.png"
+	},
+	"content_scripts": [
+		{
+			"matches": [
+				"*://*.programming-hero.com/*",
+				"*://meet.google.com/*",
+				"*://github.com/*",
+				"*://*.netlify.app/*",
+				"*://*.surge.sh/*"
+			],
+			"js": [
+				"app.js",
+				"display.js",
+				"./js/github.js",
+				"./js/buttons.js",
+				"./js/meet.js",
+				"./js/liveSite.js",
+				"./js/instructorPortal.js",
+				"./js/darkTheme.js",
+				"./js/history.js"
+			],
+			"css": ["style.css"]
+		}
+	],
+	"manifest_version": 3
+}

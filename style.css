@@ -1,0 +1,129 @@
+.c-body, .c-footer {
+  font-family: "Inter", sans-serif !important;
+}
+
+.d-flex p {
+  font-family: "Inter", sans-serif !important;
+}
+
+.card p {
+  font-family: "Inter", sans-serif !important;
+}
+
+.right-sidebar p {
+  font-family: "Inter", sans-serif !important;
+}
+
+.ex-menu {
+  width: 300px;
+  color: white;
+  background: linear-gradient(135deg, #57554c, #6d6950, #4f6269, #374d37);
+  padding: 5px 20px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+@keyframes glowLight {
+  0% {
+    box-shadow: 0 0 5px #ffd700, 0 0 15px #ffd70066, 0 0 25px #ffd70033;
+  }
+  50% {
+    box-shadow: 0 0 15px #ffd700, 0 0 30px #ffd70099, 0 0 40px #ffd70066;
+  }
+  100% {
+    box-shadow: 0 0 5px #ffd700, 0 0 15px #ffd70066, 0 0 25px #ffd70033;
+  }
+}
+
+@keyframes glowDark {
+  0% {
+    box-shadow: 0 0 5px #00b7eb, 0 0 15px #00b7eb66, 0 0 25px #00b7eb33;
+  }
+  50% {
+    box-shadow: 0 0 15px #00b7eb, 0 0 30px #00b7eb99, 0 0 40px #00b7eb66;
+  }
+  100% {
+    box-shadow: 0 0 5px #00b7eb, 0 0 15px #00b7eb66, 0 0 25px #00b7eb33;
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.theme-btn-light {
+  background: linear-gradient(
+    135deg,
+    #ffd700,
+    #ffec57,
+    #87ceeb,
+    #98fb98
+  ) !important;
+  background-size: 300% 300% !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 6px !important;
+  animation: gradientShift 6s ease infinite, glowLight 2s ease-in-out infinite !important;
+  transition: all 0.3s ease !important;
+}
+
+.theme-btn-light:hover {
+  background: linear-gradient(
+    135deg,
+    #ffec57,
+    #ffd700,
+    #98fb98,
+    #87ceeb
+  ) !important;
+  transform: scale(1.05);
+}
+
+.theme-btn-dark {
+  background: linear-gradient(
+    135deg,
+    #00b7eb,
+    #1e90ff,
+    #6a5acd,
+    #9932cc
+  ) !important;
+  background-size: 300% 300% !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 6px !important;
+  animation: gradientShift 6s ease infinite, glowDark 2s ease-in-out infinite !important;
+  transition: all 0.3s ease !important;
+}
+
+.theme-btn-dark:hover {
+  background: linear-gradient(
+    135deg,
+    #1e90ff,
+    #00b7eb,
+    #9932cc,
+    #6a5acd
+  ) !important;
+  transform: scale(1.05);
+}
+
+@keyframes waveIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(0) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
